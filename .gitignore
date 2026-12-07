@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local database and uploaded media
+*.sqlite3
+*.db
+PhotoBlogServer/media/
+
+# YOLO generated files and model weights
+YOLOv5/runs/
+YOLOv5/datasets/
+YOLOv5/yolov5s.pt
+*.onnx
+*.pth
+
+# Android generated files
+.gradle/
+**/build/
+**/.cxx/
+local.properties
+*.iml
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Backup files
+*_backup.*
+*.bak
